@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Avondale Crush</title>
-<meta name="claude:search" content="Avondale Crush is a match-3 puzzle game set on a street at dusk. Players swap mangoes, kites, blooms, leaves, mugs and drums to line up three or more, meet each house's goal and light its windows. Twelve levels, special pieces, two player avatars, helpers, sound, and touch, mouse or keyboard play. A tile-matching, swap-and-cascade puzzle.">
+<meta name="claude:search" content="Avondale Crush is a match-3 puzzle game set in a city called Christian Brothers at dusk. Players swap mangoes, kites, blooms, leaves, mugs and drums to line up three or more, meet each building's goal and light its windows. Twelve levels, special pieces, two player avatars, helpers, sound, and touch, mouse or keyboard play. A tile-matching, swap-and-cascade puzzle.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Shrikhand&display=swap">
 <style>
@@ -23,6 +23,7 @@ button.go{background:var(--coral);box-shadow:0 3px 0 #a83a26;color:#2a0b05}
 #sky{position:relative;text-align:center;padding:26px 0 0;overflow:hidden}
 #sky h1{font-size:clamp(40px,9vw,52px);position:relative;text-shadow:0 3px 0 var(--ink)}
 #sky p{padding:0 16px;position:relative;margin:8px auto 0;max-width:34em}
+#sky #city{font-size:20px;color:var(--glow)}
 #sky .row{position:relative;display:flex;gap:10px;justify-content:center;margin:16px 0 0}
 #sky>svg{display:block;width:100%;height:170px;margin-top:-26px}
 #streets{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:repeating-linear-gradient(#ef8d62 0 150px,#d9744f 150px 202px,var(--ink) 202px 212px);--x:0}
@@ -102,16 +103,16 @@ button.go{background:var(--coral);box-shadow:0 3px 0 #a83a26;color:#2a0b05}
 </defs></svg>
 
 <main id="home">
-<div id="sky"><h1>Avondale Crush</h1><p>Match three to light up the street, one house at a time.</p>
+<div id="sky"><h1>Avondale Crush</h1><p id="city">Welcome to <b>Christian Brothers</b></p><p>Match three to light up the city, one building at a time.</p>
 <div id="who" role="group" aria-label="Choose your player"></div>
 <div class="row"><button class="go" id="play">Play</button><button id="how">How to play</button></div>
-<svg viewBox="0 0 1200 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="600" cy="140" r="74" fill="#ffd98a"/><path d="M0 120Q180 60 380 112T780 104T1200 90V170H0Z" fill="#c9654f"/><path d="M0 150Q240 100 520 146T1200 128V170H0Z" fill="#96443f"/>
+<svg viewBox="0 0 1200 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><circle cx="600" cy="140" r="74" fill="#ffd98a"/><path d="M0 170V52H46V170ZM46 170V69H95V170ZM95 170V53H134V170ZM134 170V54H201V170ZM201 170V86H261V170ZM261 170V90H321V170ZM321 170V102H366V170ZM366 170V72H424V170ZM424 170V98H479V170ZM479 170V91H553V170ZM553 170V66H619V170ZM619 170V63H664V170ZM664 170V69H734V170ZM734 170V74H770V170ZM770 170V97H829V170ZM829 170V91H867V170ZM867 170V61H909V170ZM909 170V53H959V170ZM959 170V103H1034V170ZM1034 170V62H1091V170ZM1091 170V79H1162V170ZM1162 170V93H1224V170Z" fill="#c9654f"/><path d="M0 170V91H51V170ZM57 170V85H110V170ZM116 170V133H173V170ZM179 170V124H236V170ZM242 170V114H300V170ZM306 170V113H345V170ZM351 170V125H390V170ZM396 170V92H433V170ZM439 170V121H488V170ZM494 170V83H568V170ZM574 170V115H642V170ZM648 170V112H714V170ZM720 170V123H763V170ZM769 170V78H806V170ZM812 170V92H847V170ZM853 170V125H909V170ZM915 170V117H961V170ZM967 170V99H1035V170ZM1041 170V81H1102V170ZM1108 170V122H1165V170ZM1171 170V82H1233V170Z" fill="#7d3a45"/><path d="M8 101h6v8h-6zM22 101h6v8h-6zM8 117h6v8h-6zM8 133h6v8h-6zM8 149h6v8h-6zM36 149h6v8h-6zM65 95h6v8h-6zM65 111h6v8h-6zM79 127h6v8h-6zM93 127h6v8h-6zM79 143h6v8h-6zM93 143h6v8h-6zM152 143h6v8h-6zM201 134h6v8h-6zM250 124h6v8h-6zM264 124h6v8h-6zM250 140h6v8h-6zM278 140h6v8h-6zM314 123h6v8h-6zM328 123h6v8h-6zM328 139h6v8h-6zM359 135h6v8h-6zM373 135h6v8h-6zM404 134h6v8h-6zM418 134h6v8h-6zM447 131h6v8h-6zM475 131h6v8h-6zM447 147h6v8h-6zM461 147h6v8h-6zM475 147h6v8h-6zM502 93h6v8h-6zM516 93h6v8h-6zM530 93h6v8h-6zM558 93h6v8h-6zM516 125h6v8h-6zM530 125h6v8h-6zM558 125h6v8h-6zM502 141h6v8h-6zM530 141h6v8h-6zM582 125h6v8h-6zM610 125h6v8h-6zM624 125h6v8h-6zM596 141h6v8h-6zM728 133h6v8h-6zM742 133h6v8h-6zM791 88h6v8h-6zM834 102h6v8h-6zM820 134h6v8h-6zM834 134h6v8h-6zM889 135h6v8h-6zM923 127h6v8h-6zM951 127h6v8h-6zM923 143h6v8h-6zM937 143h6v8h-6zM951 143h6v8h-6zM1003 109h6v8h-6zM975 125h6v8h-6zM989 125h6v8h-6zM1003 125h6v8h-6zM1017 141h6v8h-6zM1091 91h6v8h-6zM1049 107h6v8h-6zM1063 107h6v8h-6zM1077 107h6v8h-6zM1063 123h6v8h-6zM1063 139h6v8h-6zM1077 139h6v8h-6zM1116 132h6v8h-6zM1130 148h6v8h-6zM1144 148h6v8h-6zM1179 92h6v8h-6zM1207 92h6v8h-6zM1221 92h6v8h-6zM1179 108h6v8h-6zM1179 124h6v8h-6zM1193 124h6v8h-6zM1207 124h6v8h-6zM1207 140h6v8h-6zM1221 140h6v8h-6z" fill="#ffe27a"/>
 <g fill="#6f3f9e"><path d="M250 170V110H262V170Z" fill="#4a2630"/><circle cx="222" cy="98" r="30"/><circle cx="262" cy="80" r="36"/><circle cx="298" cy="102" r="28"/><path d="M900 170V104H913V170Z" fill="#4a2630"/><circle cx="870" cy="94" r="31"/><circle cx="910" cy="72" r="38"/><circle cx="950" cy="98" r="29"/></g><g fill="#9a63e8"><circle cx="250" cy="70" r="20"/><circle cx="216" cy="90" r="16"/><circle cx="898" cy="61" r="22"/><circle cx="862" cy="86" r="17"/></g></svg></div>
 <div id="streets"></div>
 <footer id="tot"></footer></main>
 
 <main id="game" hidden>
-<div id="bar"><button id="back">Street</button><h2 id="name"></h2><button id="snd" aria-pressed="true">Sound on</button></div>
+<div id="bar"><button id="back">City</button><h2 id="name"></h2><button id="snd" aria-pressed="true">Sound on</button></div>
 <div id="info"><div id="me"></div><div><small>Moves</small><div class="big" id="moves"></div></div><div id="goals" class="goals"></div><div id="score"><small>Score</small><div class="big" id="pts"></div></div><div id="track"><div id="fill"></div><i></i><i></i><i></i></div></div>
 <div id="boardbox"><div id="board" tabindex="0" role="application" aria-label="Game board. Arrow keys move, Enter picks up a piece, then an arrow swaps it."></div></div>
 <div id="tools"><button id="broom" aria-pressed="false"></button><button id="mix"></button><button id="again">Restart</button></div>
@@ -183,18 +184,18 @@ E.drop=S=>{const born=[];for(let c=0;c<8;c++){const ix=[];for(let r=7;r>=0;r--)i
 E.goals=L=>[...(L.dust?[{k:'dust',n:[...L.map.join('')].reduce((a,x)=>a+(x==='o'?1:x==='O'?2:0),0)}]:[]),...Object.entries(L.get||{}).map(([k,n])=>({k:+k,n})),...(L.pts?[{k:'pts',n:L.pts}]:[])];
 E.points=(res,chain,spawns)=>res.out.length*20*chain+res.dust.length*40+spawns.length*60;
 E.levels=[
-{name:'Corner shop',types:5,moves:18,pts:3000,stars:[3000,5000,7500]},
-{name:'Fruit stall',types:5,moves:18,get:{0:22},stars:[1500,4500,7000]},
-{name:'Barber',types:5,moves:20,get:{1:20,4:20},stars:[1500,5000,7500]},
-{name:'Bakery',types:5,moves:22,dust:1,map:['........','........','..oooo..','..oooo..','..oooo..','..oooo..','........','........'],stars:[1500,5500,8500]},
-{name:'Kite maker',types:5,moves:22,get:{1:30,3:20},map:['#......#','........','........','........','........','........','........','#......#'],stars:[1500,5500,8000]},
-{name:'Tea room',types:6,moves:24,get:{4:24,2:18},stars:[1500,4500,6500]},
-{name:'Tailor',types:5,moves:24,dust:1,map:['...##...','........','oo....oo','oooooooo','oooooooo','oo....oo','........','...##...'],stars:[1500,6000,9000]},
-{name:'Bookshop',types:6,moves:26,pts:4000,get:{5:18},stars:[4000,5500,7500]},
-{name:'Drum house',types:6,moves:32,dust:1,get:{5:18},map:['##....##','#......#','..oooo..','..oooo..','..oOOo..','..oooo..','#......#','##....##'],stars:[1500,5500,7500]},
-{name:'Clock repair',types:6,moves:30,dust:1,map:['........','.oooooo.','.o....o.','.o.##.o.','.o.##.o.','.o....o.','.oooooo.','........'],stars:[1500,5500,8000]},
-{name:'Flower house',types:6,moves:32,dust:1,get:{2:20},map:['...oo...','..oooo..','.oo..oo.','oo....oo','oo....oo','.oo..oo.','..oooo..','...oo...'],stars:[1500,6500,9000]},
-{name:'Town hall',types:6,moves:38,dust:1,get:{0:18,1:18},map:['........','.oooooo.','.ooOOoo.','...##...','...##...','.ooOOoo.','.oooooo.','........'],stars:[1500,8000,10500]}];
+{name:'City Gate',types:5,moves:18,pts:3000,stars:[3000,5000,7500]},
+{name:'Bus Station',types:5,moves:18,get:{0:22},stars:[1500,4500,7000]},
+{name:'Barbershop',types:5,moves:20,get:{1:20,4:20},stars:[1500,5000,7500]},
+{name:'Ball Court',types:5,moves:22,dust:1,map:['........','........','..oooo..','..oooo..','..oooo..','..oooo..','........','........'],stars:[1500,5500,8500]},
+{name:'Kite Hill',types:5,moves:22,get:{1:30,3:20},map:['#......#','........','........','........','........','........','........','#......#'],stars:[1500,5500,8000]},
+{name:'Rooftop Café',types:6,moves:24,get:{4:24,2:18},stars:[1500,4500,6500]},
+{name:'Night Market',types:5,moves:24,dust:1,map:['...##...','........','oo....oo','oooooooo','oooooooo','oo....oo','........','...##...'],stars:[1500,6000,9000]},
+{name:'The Library',types:6,moves:26,pts:4000,get:{5:18},stars:[4000,5500,7500]},
+{name:'Drum Hall',types:6,moves:32,dust:1,get:{5:18},map:['##....##','#......#','..oooo..','..oooo..','..oOOo..','..oooo..','#......#','##....##'],stars:[1500,5500,7500]},
+{name:'Clock Tower',types:6,moves:30,dust:1,map:['........','.oooooo.','.o....o.','.o.##.o.','.o.##.o.','.o....o.','.oooooo.','........'],stars:[1500,5500,8000]},
+{name:'Jacaranda Park',types:6,moves:32,dust:1,get:{2:20},map:['...oo...','..oooo..','.oo..oo.','oo....oo','oo....oo','.oo..oo.','..oooo..','...oo...'],stars:[1500,6500,9000]},
+{name:'City Hall',types:6,moves:38,dust:1,get:{0:18,1:18},map:['........','.oooooo.','.ooOOoo.','...##...','...##...','.ooOOoo.','.oooooo.','........'],stars:[1500,8000,10500]}];
 return E})();
 if(typeof module!=='undefined')module.exports=E;
 </script>
@@ -235,15 +236,16 @@ let calmDown=0;function mood(m,ms){clearTimeout(calmDown);$('me').innerHTML=face
 // ---------- street
 const WALL=['#f7c65b','#e85f4a','#3aa6a0','#f2a0b5','#fff1d6','#7c5bc0'];
 function house(i,stars,locked){const w=WALL[(i*5+(i>>2))%6],r=i%3,ink='#0d2c38';
-  const roof=r===0?'M12 62L75 16L138 62Z':r===1?'M14 62V34H40V22H110V34H136V62Z':'M10 62L30 28H120L140 62Z';
+  const lit=stars?'#ffe27a':'#2c5a6b';
+  const top=['<path d="M46 34V24M62 34V24" stroke-width="4"/><path d="M40 6H68V26H40Z"/><path d="M36 7L54 -4L72 7Z"/><path d="M96 34V18H122V34"/>','<path d="M75 12V-6" stroke-width="4"/><path d="M34 34V22H52V11H98V22H116V34Z"/>','<path d="M75 6V-5" stroke-width="4"/><path d="M36 34C36 -4 114 -4 114 34Z"/>'][r];
   const win=(x,k)=>`<g><rect x="${x}" y="72" width="26" height="28" rx="3" fill="${locked?'#5b4a4a':stars>k?'#ffe27a':'#2c5a6b'}" stroke="${ink}" stroke-width="3"/>${locked?`<path d="M${x+3} 80H${x+23}M${x+3} 87H${x+23}M${x+3} 94H${x+23}" stroke="${ink}" stroke-width="2"/>`:`<path d="M${x+13} 72V100M${x} 86H${x+26}" stroke="${ink}" stroke-width="2.5"/>`}</g>`;
-  return `<svg class="h" viewBox="0 0 150 150" aria-hidden="true"><g ${locked?'style="filter:saturate(.35) brightness(.72)"':''}><path d="${roof}" fill="${['#7a2f3a','#0f6070','#a8432f'][r]}" stroke="${ink}" stroke-width="3" stroke-linejoin="round"/><rect x="18" y="62" width="114" height="88" fill="${w}" stroke="${ink}" stroke-width="3"/><path d="M112 63.5H130.5V150H112Z" fill="${ink}" opacity=".18"/><path d="M18 62H132" stroke="${ink}" stroke-width="7"/>${win(24,0)}${win(62,1)}${win(100,2)}<rect x="60" y="108" width="30" height="42" fill="${ink}"/><rect x="64" y="112" width="22" height="38" fill="${stars?'#ffb84d':'#7a4a2c'}"/><path d="${i%2?'M22 108H54V120Q46 126 38 120T22 120ZM96 108H128V120Q120 126 112 120T96 120Z':'M22 108H54V122H22ZM96 108H128V122H96Z'}" fill="#fff1d6" stroke="${ink}" stroke-width="2.5"/></g><circle cx="75" cy="44" r="14" fill="#fff1d6" stroke="${ink}" stroke-width="3"/><text x="75" y="50" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="17" fill="${ink}">${i+1}</text></svg>`}
+  return `<svg class="h" viewBox="0 -10 150 160" aria-hidden="true"><g ${locked?'style="filter:saturate(.35) brightness(.72)"':''}><g fill="${['#7a2f3a','#0f6070','#a8432f'][r]}" stroke="${ink}" stroke-width="3" stroke-linejoin="round">${top}</g><rect x="18" y="34" width="114" height="116" fill="${w}" stroke="${ink}" stroke-width="3"/><path d="M112 35.5H130.5V150H112Z" fill="${ink}" opacity=".18"/><path d="M13 34H137" stroke="${ink}" stroke-width="6"/><g fill="${locked?'#5b4a4a':lit}" stroke="${ink}" stroke-width="2.5"><path d="M25 43H36V61H25ZM42 43H53V61H42ZM97 43H108V61H97ZM114 43H125V61H114Z"/></g>${win(24,0)}${win(62,1)}${win(100,2)}<rect x="60" y="108" width="30" height="42" fill="${ink}"/><rect x="64" y="112" width="22" height="38" fill="${stars?'#ffb84d':'#7a4a2c'}"/><path d="${i%2?'M22 108H54V120Q46 126 38 120T22 120ZM96 108H128V120Q120 126 112 120T96 120Z':'M22 108H54V122H22ZM96 108H128V122H96Z'}" fill="#fff1d6" stroke="${ink}" stroke-width="2.5"/></g><circle cx="75" cy="50" r="14" fill="#fff1d6" stroke="${ink}" stroke-width="3"/><text x="75" y="56" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="800" font-size="17" fill="${ink}">${i+1}</text></svg>`}
 const nextUp=()=>{const i=E.levels.findIndex((_,i)=>!P().stars[i]);return i<0?0:i};
 function home(){run++;G=null;busy=false;$('game').hidden=true;$('dlg').hidden=true;$('home').hidden=false;const n=E.levels.findIndex((_,i)=>!P().stars[i]);
-  $('streets').innerHTML=E.levels.map((L,i)=>{const s=P().stars[i]||0,lock=n>=0&&i>n;return`<button class="house" data-i="${i}" ${lock?'disabled':''} aria-label="House ${i+1}, ${L.name}, ${lock?'locked':s+' of 3 windows lit'}">${house(i,s,lock)}<span>${L.name}</span></button>`}).join('');
+  $('streets').innerHTML=E.levels.map((L,i)=>{const s=P().stars[i]||0,lock=n>=0&&i>n;return`<button class="house" data-i="${i}" ${lock?'disabled':''} aria-label="Level ${i+1}, ${L.name}, ${lock?'locked':s+' of 3 windows lit'}">${house(i,s,lock)}<span>${L.name}</span></button>`}).join('');
   $('who').innerHTML=Object.entries(WHO).map(([k,n])=>{const on=(save.who||'jason')===k;return`<button data-w="${k}" aria-pressed="${on}">${face(k,on?'yay':'ok')}<b>${n}</b></button>`}).join('');
-  $('tot').textContent=`${P().stars.reduce((a,b)=>a+(b||0),0)} of ${E.levels.length*3} windows lit. Finish a house to open the next one.`;
-  $('play').textContent=n<0?'Play again':n?`Play house ${n+1}`:'Play'}
+  $('tot').textContent=`${P().stars.reduce((a,b)=>a+(b||0),0)} of ${E.levels.length*3} windows lit. Finish a building to open the next one.`;
+  $('play').textContent=n<0?'Play again':n?`Play level ${n+1}`:'Play'}
 $('streets').onclick=e=>{const b=e.target.closest('.house');if(b&&!b.disabled)intro(+b.dataset.i)};
 $('who').onclick=e=>{const b=e.target.closest('[data-w]');if(!b)return;save.who=b.dataset.w;keep();home();document.querySelector(`[data-w=${save.who}]`).focus();audio();pluck(7,.2)};
 $('play').onclick=()=>intro(nextUp());
@@ -293,7 +295,7 @@ async function settle(step,me){let chain=0;
     pluck(4+chain,.2);pluck(6+chain,.16,.07);if(res.blasts.length)whoosh();res.blasts.forEach(beam);
     const lite=res.out.length>30;res.out.forEach(({i,p},k)=>{els.get(p.id)?.classList.add('pop');if(!lite||k%3===0)bits(i,p.t)});
     for(const s of step.spawns)put(G.S.g[s.i],s.i>>3,s.i&7).classList.add('born');
-    floor();hud();if(chain===2||step.spawns.length)mood('yay',1600);if(chain===3)say('Lovely!');if(chain===5)say('Street party!');
+    floor();hud();if(chain===2||step.spawns.length)mood('yay',1600);if(chain===3)say('Lovely!');if(chain===5)say('City party!');
     await sleep(230);if(me!==run)return false;
     for(const{p}of res.out){els.get(p.id)?.remove();els.delete(p.id)}
     const born=E.drop(G.S);for(const b of born)put(G.S.g[b.i],b.row,b.i&7);void $('board').offsetWidth;draw();
@@ -305,9 +307,9 @@ async function finish(me){
       if(!set.length)break;draw();hud();pluck(10,.15);await sleep(320);if(me!==run)return;if(!await settle({seeds:new Set(set),spawns:[]},me))return}
     const L=E.levels[G.n],n=G.n,s=G.pts>=L.stars[2]?3:G.pts>=L.stars[1]?2:1,last=n===E.levels.length-1;
     P().stars[n]=Math.max(P().stars[n]||0,s);P().best[n]=Math.max(P().best[n]||0,G.pts);keep();
-    show(`${face(save.who||'jason','yay')}${house(n,s,false)}<h2 id="dt">${last?'The whole street is lit':'House lit'}</h2><p>${s} of 3 windows, ${G.pts.toLocaleString()} points.</p>`,[last?['See the street',home]:['Next house',()=>intro(n+1)],['Replay',()=>start(n)],...(last?[]:[['Street',home]])]);return}
+    show(`${face(save.who||'jason','yay')}${house(n,s,false)}<h2 id="dt">${last?'Christian Brothers is all lit up':L.name+' is lit'}</h2><p>${s} of 3 windows, ${G.pts.toLocaleString()} points.</p>`,[last?['See the city',home]:['Next level',()=>intro(n+1)],['Replay',()=>start(n)],...(last?[]:[['City',home]])]);return}
   if(G.moves<=0){busy=true;mood('sad');[4,2,0].forEach((n,k)=>pluck(n,.18,k*.16,.7));await sleep(500);if(me!==run)return;const n=G.n;
-    show(`${face(save.who||'jason','sad')}<h2 id="dt">Out of moves</h2><p>Still needed: ${G.goals.filter(g=>(g.k==='pts'?G.pts:g.got)<g.n).map(g=>goalText({...g,n:g.n-(g.k==='pts'?G.pts:g.got)}).toLowerCase()).join(', ')}.</p>`,[['Try again',()=>start(n)],['Street',home]]);return}
+    show(`${face(save.who||'jason','sad')}<h2 id="dt">Out of moves</h2><p>Still needed: ${G.goals.filter(g=>(g.k==='pts'?G.pts:g.got)<g.n).map(g=>goalText({...g,n:g.n-(g.k==='pts'?G.pts:g.got)}).toLowerCase()).join(', ')}.</p>`,[['Try again',()=>start(n)],['City',home]]);return}
   if(!E.moves(G.S).length){say('Shuffling');await sleep(500);if(me!==run)return;E.shuffle(G.S);draw();await sleep(250);if(me!==run)return}
   busy=false;wake()}
 async function trySwap(a,b){if(busy||b<0||!G.S.g[a]||!G.S.g[b])return;const me=run;busy=true;mark(-1);wake();const S=G.S;
@@ -316,7 +318,7 @@ async function trySwap(a,b){if(busy||b<0||!G.S.g[a]||!G.S.g[b])return;const me=r
 async function sweep(i){if(busy||!G.S.g[i])return;const me=run;broom=false;G.broom--;busy=true;whoosh();if(await settle({seeds:new Set([i]),spawns:[]},me))finish(me)}
 $('broom').onclick=()=>{if(busy)return;broom=!broom;mark(-1);hud();if(broom)$('live').textContent='Pick a piece to sweep away'};
 $('mix').onclick=async()=>{if(busy||!G.mix)return;G.mix--;const me=run;busy=true;mark(-1);E.shuffle(G.S);draw();hud();whoosh();await sleep(260);if(me===run){busy=false;wake()}};
-$('again').onclick=()=>{const n=G.n;show('<h2 id="dt">Restart this house?</h2><p>Your score and moves here start over.</p>',[['Restart',()=>start(n)],['Keep playing',()=>$('board').focus()]])};
+$('again').onclick=()=>{const n=G.n;show('<h2 id="dt">Restart this level?</h2><p>Your score and moves here start over.</p>',[['Restart',()=>start(n)],['Keep playing',()=>$('board').focus()]])};
 $('back').onclick=home;
 const snd=()=>{$('snd').textContent=save.sound?'Sound on':'Sound off';$('snd').setAttribute('aria-pressed',save.sound)};
 $('snd').onclick=()=>{save.sound=!save.sound;keep();snd();audio()};
